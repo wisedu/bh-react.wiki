@@ -59,35 +59,35 @@ module.exports = {
 };
 ```
 
-# 安装环境依赖
+# 安装环境的依赖
 ```javascript
-`{`
-  `"name": "bh_react",`
-  `"version": "1.0.0",`
-  `"description": "",`
-  `"main": "gulpfile.js",`
-  `"dependencies": {`
-    `"babel-preset-es2015": "^6.1.18",`
-    `"babel-preset-react": "^6.1.18",`
-    `"babel-preset-stage-0": "^6.1.18",`
-    `"babel-preset-stage-1": "^6.1.18",`
-    `"babel-preset-stage-2": "^6.1.18",`
-    `"babel-preset-stage-3": "^6.1.18",`
-    `"css-loader": "^0.23.0",`
-    `"extract-text-webpack-plugin": "^0.9.1",`
-    `"json-loader": "^0.5.3",`
-    `"less": "^2.5.3",`
-    `"less-loader": "^2.2.1",`
-    `"react-dom": "^0.14.2",`
-    `"style-loader": "^0.13.0",`
-    `"webpack": "^1.12.6",`
-    `"gulp": "^3.9.0"`
-  `},`
-  `"devDependencies": {},`
-  `"scripts": {`
-    `"test": "echo \"Error: no test specified\" && exit 1"`
-  `},`
-  `"author": "",`
-  `"license": "ISC"`
-`}`
+{
+  "name": "bh_react",
+  "version": "1.0.0",
+  "description": "",
+  "main": "gulpfile.js",
+  "dependencies": {
+    "babel-preset-es2015": "^6.1.18",
+    "babel-preset-react": "^6.1.18",
+    "babel-preset-stage-0": "^6.1.18",
+    "babel-preset-stage-1": "^6.1.18",
+    "babel-preset-stage-2": "^6.1.18",
+    "babel-preset-stage-3": "^6.1.18",
+    "css-loader": "^0.23.0",
+    "extract-text-webpack-plugin": "^0.9.1",
+    "json-loader": "^0.5.3",
+    "less": "^2.5.3",
+    "less-loader": "^2.2.1",
+    "react-dom": "^0.14.2",
+    "style-loader": "^0.13.0",
+    "webpack": "^1.12.6",
+    "gulp": "^3.9.0"
+  },
+  "devDependencies": {},
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC"
+}
 ```
