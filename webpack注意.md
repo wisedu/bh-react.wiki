@@ -1,6 +1,6 @@
 [webpack官网](https://webpack.github.io)
 
-```json
+```javascript
 var webpack = require('webpack');
 //提取css插件
 var ExtractTextPlugin = require("extract-text-webpack-plugin");
