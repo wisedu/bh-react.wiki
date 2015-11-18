@@ -60,7 +60,7 @@ module.exports = {
 ```
 
 # 安装环境依赖
-
+```javascript
 `{`
   `"name": "bh_react",`
   `"version": "1.0.0",`
@@ -90,3 +90,4 @@ module.exports = {
   `"author": "",`
   `"license": "ISC"`
 `}`
+```
