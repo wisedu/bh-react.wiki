@@ -1,61 +1,63 @@
 [webpack官网](https://webpack.github.io)
 
-`var webpack = require('webpack');`
-`//提取css插件`
-`var ExtractTextPlugin = require("extract-text-webpack-plugin");`
-`var path = require('path');`
+```json
+var webpack = require('webpack');
+//提取css插件
+var ExtractTextPlugin = require("extract-text-webpack-plugin");
+var path = require('path');
 
-`//打包的文件`
-`var entry = {};`
-`//bh 打包出来的文件名`
-`entry["bh"] = ["./src/test.js"];`
+//打包的文件
+var entry = {};
+//bh 打包出来的文件名
+entry["bh"] = ["./src/test.js"];
 
-`module.exports = {`
-  `entry: entry,`
+module.exports = {
+  entry: entry,
 
-  `resolve: {`
-    `extensions: ['', '.js', '.jsx']`
-  `},`
+  resolve: {
+    extensions: ['', '.js', '.jsx']
+  },
 
-  `output: {`
-    `path: path.join(process.cwd(), 'dist'),`
-    `filename: '[name].js'`
-  `},`
+  output: {
+    path: path.join(process.cwd(), 'dist'),
+    filename: '[name].js'
+  },
 
-  `module: {`
-    `loaders: [{`
-      `test: /\.jsx?$/,`
-      `exclude: /node_modules/,`
-      `loader: 'babel',`
-      `query:{`
-        `//解除babel对文件大小的限制`
-        `"compact": false,`
-        `//编译js或jsx文件所需要babel的插件`
-        `"presets": ["react", "es2015", "stage-0", "stage-1", "stage-2", "stage-3"]`
-      `}`
-    `}, {`
-      `test: /\.json$/,`
-      `loader: 'json-loader'`
-    `}, {`
-      `test: /\.less$/,`
-      `loader: ExtractTextPlugin.extract(`
-          `'style-loader',"css-loader!less-loader"`
-      `)`
-    `}, {`
-      `test: /\.css$/,`
-      `loader: ExtractTextPlugin.extract(`
-          `'style-loader', 'css-loader'`
-      `)`
-    `}]`
-  `},`
+  module: {
+    loaders: [{
+      test: /\.jsx?$/,
+      exclude: /node_modules/,
+      loader: 'babel',
+      query:{
+        //解除babel对文件大小的限制
+        "compact": false,
+        //编译js或jsx文件所需要babel的插件
+        "presets": ["react", "es2015", "stage-0", "stage-1", "stage-2", "stage-3"]
+      }
+    }, {
+      test: /\.json$/,
+      loader: 'json-loader'
+    }, {
+      test: /\.less$/,
+      loader: ExtractTextPlugin.extract(
+          'style-loader',"css-loader!less-loader"
+      )
+    }, {
+      test: /\.css$/,
+      loader: ExtractTextPlugin.extract(
+          'style-loader', 'css-loader'
+      )
+    }]
+  },
 
-  `//将提取出来的css写入bh.css`
-  `plugins: [`
-    `new ExtractTextPlugin('[name].css')`
-  `],`
-  `//生产map文件`
-  `devtool: 'source-map'`
-`};`
+  //将提取出来的css写入bh.css
+  plugins: [
+    new ExtractTextPlugin('[name].css')
+  ],
+  //生产map文件
+  devtool: 'source-map'
+};
+```
 
 # 安装环境依赖
 
