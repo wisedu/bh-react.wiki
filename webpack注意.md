@@ -1,4 +1,5 @@
 [webpack官网](https://webpack.github.io)
+[babel官网](http://babeljs.io/)
 
 ```javascript
 var webpack = require('webpack');
